@@ -1,0 +1,113 @@
+sample,historical_type,candidate_label,label_status,n
+D142_RLL_5B1_8,Alveolar type 2,AT2-like,provisional,1763
+D142_RLL_5B1_8,Alveolar type 2,Airway progenitor-like,provisional,206
+D142_RLL_5B1_8,Alveolar type 2,Basal-like,provisional,635
+D142_RLL_5B1_8,Alveolar type 2,Club/secretory-like,provisional,46
+D142_RLL_5B1_8,Alveolar type 2,Deuterosomal-like,provisional,423
+D142_RLL_5B1_8,Alveolar type 2,Epithelial mixed/unresolved,provisional,7446
+D142_RLL_5B1_8,Alveolar type 2,Epithelial unresolved,provisional,395
+D142_RLL_5B1_8,Alveolar type 2,Goblet-like,provisional,22
+D142_RLL_5B1_8,Alveolar type 2,Neuroendocrine-like,provisional,236
+D142_RLL_5B1_8,Ciliated,AT2-like,provisional,382
+D142_RLL_5B1_8,Ciliated,Airway progenitor-like,provisional,436
+D142_RLL_5B1_8,Ciliated,Basal-like,provisional,1113
+D142_RLL_5B1_8,Ciliated,Club/secretory-like,provisional,144
+D142_RLL_5B1_8,Ciliated,Deuterosomal-like,provisional,436
+D142_RLL_5B1_8,Ciliated,Epithelial mixed/unresolved,provisional,6758
+D142_RLL_5B1_8,Ciliated,Epithelial unresolved,provisional,447
+D142_RLL_5B1_8,Ciliated,Goblet-like,provisional,75
+D142_RLL_5B1_8,Ciliated,Neuroendocrine-like,provisional,268
+D142_RLL_5B1_8,Erythroid,Erythroid,historical_not_reassigned,4045
+D142_RLL_5B1_8,Fibroblast,Fibroblast,historical_not_reassigned,15706
+D142_RLL_5B1_8,Macrophage,Macrophage,historical_not_reassigned,8942
+D142_RLL_5B1_8,Mesothelial,Mesothelial,historical_not_reassigned,4619
+D142_RLL_5B1_8,Neural (unresolved),Neural (unresolved),historical_not_reassigned,4071
+D142_RLL_5B1_8,Pericyte,Pericyte,historical_not_reassigned,4304
+D142_RLL_5B1_8,Schwann/nerve,Schwann/nerve,historical_not_reassigned,2847
+D142_RLL_5B1_8,Smooth muscle,Smooth muscle,historical_not_reassigned,6792
+D142_RLL_5B1_8,Vascular endothelial,Vascular endothelial,historical_not_reassigned,19173
+D194_RLL_5A2_6,Alveolar type 1,AT1-like,provisional,2
+D194_RLL_5A2_6,Alveolar type 1,Epithelial mixed/unresolved,provisional,20
+D194_RLL_5A2_6,Alveolar type 1,Epithelial unresolved,provisional,5
+D194_RLL_5A2_6,Alveolar type 1,Neuroendocrine-like,provisional,1
+D194_RLL_5A2_6,Alveolar type 2,AT1-like,provisional,2377
+D194_RLL_5A2_6,Alveolar type 2,Basal-like,provisional,536
+D194_RLL_5A2_6,Alveolar type 2,Ciliated-like,provisional,127
+D194_RLL_5A2_6,Alveolar type 2,Club/secretory-like,provisional,368
+D194_RLL_5A2_6,Alveolar type 2,Deuterosomal-like,provisional,1273
+D194_RLL_5A2_6,Alveolar type 2,Distal progenitor-like,provisional,169
+D194_RLL_5A2_6,Alveolar type 2,Epithelial mixed/unresolved,provisional,20038
+D194_RLL_5A2_6,Alveolar type 2,Epithelial unresolved,provisional,6127
+D194_RLL_5A2_6,Alveolar type 2,Neuroendocrine-like,provisional,1440
+D194_RLL_5A2_6,Ciliated,AT1-like,provisional,269
+D194_RLL_5A2_6,Ciliated,Basal-like,provisional,191
+D194_RLL_5A2_6,Ciliated,Ciliated-like,provisional,48
+D194_RLL_5A2_6,Ciliated,Club/secretory-like,provisional,68
+D194_RLL_5A2_6,Ciliated,Deuterosomal-like,provisional,193
+D194_RLL_5A2_6,Ciliated,Distal progenitor-like,provisional,12
+D194_RLL_5A2_6,Ciliated,Epithelial mixed/unresolved,provisional,5752
+D194_RLL_5A2_6,Ciliated,Epithelial unresolved,provisional,1028
+D194_RLL_5A2_6,Ciliated,Neuroendocrine-like,provisional,380
+D194_RLL_5A2_6,Erythroid,Erythroid,historical_not_reassigned,5795
+D194_RLL_5A2_6,Fibroblast,Fibroblast,historical_not_reassigned,21478
+D194_RLL_5A2_6,Macrophage,Macrophage,historical_not_reassigned,10624
+D194_RLL_5A2_6,Mesothelial,Mesothelial,historical_not_reassigned,12930
+D194_RLL_5A2_6,Neural (unresolved),Neural (unresolved),historical_not_reassigned,12603
+D194_RLL_5A2_6,Pericyte,Pericyte,historical_not_reassigned,4643
+D194_RLL_5A2_6,Schwann/nerve,Schwann/nerve,historical_not_reassigned,2585
+D194_RLL_5A2_6,Smooth muscle,Smooth muscle,historical_not_reassigned,9803
+D194_RLL_5A2_6,Vascular endothelial,Vascular endothelial,historical_not_reassigned,46872
+D327_RLL_4A2_6,Alveolar type 2,AT1-like,provisional,974
+D327_RLL_4A2_6,Alveolar type 2,AT2-like,provisional,30
+D327_RLL_4A2_6,Alveolar type 2,Basal-like,provisional,219
+D327_RLL_4A2_6,Alveolar type 2,Ciliated-like,provisional,69
+D327_RLL_4A2_6,Alveolar type 2,Club/secretory-like,provisional,208
+D327_RLL_4A2_6,Alveolar type 2,Distal progenitor-like,provisional,1048
+D327_RLL_4A2_6,Alveolar type 2,Epithelial mixed/unresolved,provisional,6013
+D327_RLL_4A2_6,Alveolar type 2,Epithelial unresolved,provisional,3588
+D327_RLL_4A2_6,Alveolar type 2,Goblet-like,provisional,104
+D327_RLL_4A2_6,Alveolar type 2,Neuroendocrine-like,provisional,2245
+D327_RLL_4A2_6,Ciliated,AT1-like,provisional,156
+D327_RLL_4A2_6,Ciliated,AT2-like,provisional,1
+D327_RLL_4A2_6,Ciliated,Basal-like,provisional,114
+D327_RLL_4A2_6,Ciliated,Ciliated-like,provisional,23
+D327_RLL_4A2_6,Ciliated,Club/secretory-like,provisional,66
+D327_RLL_4A2_6,Ciliated,Distal progenitor-like,provisional,207
+D327_RLL_4A2_6,Ciliated,Epithelial mixed/unresolved,provisional,2173
+D327_RLL_4A2_6,Ciliated,Epithelial unresolved,provisional,790
+D327_RLL_4A2_6,Ciliated,Goblet-like,provisional,44
+D327_RLL_4A2_6,Ciliated,Neuroendocrine-like,provisional,674
+D327_RLL_4A2_6,Erythroid,Erythroid,historical_not_reassigned,7720
+D327_RLL_4A2_6,Fibroblast,Fibroblast,historical_not_reassigned,41153
+D327_RLL_4A2_6,Macrophage,Macrophage,historical_not_reassigned,27160
+D327_RLL_4A2_6,Mesothelial,Mesothelial,historical_not_reassigned,10899
+D327_RLL_4A2_6,Neural (unresolved),Neural (unresolved),historical_not_reassigned,5375
+D327_RLL_4A2_6,Pericyte,Pericyte,historical_not_reassigned,3590
+D327_RLL_4A2_6,Schwann/nerve,Schwann/nerve,historical_not_reassigned,2393
+D327_RLL_4A2_6,Smooth muscle,Smooth muscle,historical_not_reassigned,10567
+D327_RLL_4A2_6,Vascular endothelial,Vascular endothelial,historical_not_reassigned,46123
+D430_RLL_7A2_6,Alveolar type 2,AT2-like,provisional,167
+D430_RLL_7A2_6,Alveolar type 2,Ciliated-like,provisional,910
+D430_RLL_7A2_6,Alveolar type 2,Club/secretory-like,provisional,664
+D430_RLL_7A2_6,Alveolar type 2,Deuterosomal-like,provisional,587
+D430_RLL_7A2_6,Alveolar type 2,Distal progenitor-like,provisional,532
+D430_RLL_7A2_6,Alveolar type 2,Epithelial mixed/unresolved,provisional,19177
+D430_RLL_7A2_6,Alveolar type 2,Epithelial unresolved,provisional,12961
+D430_RLL_7A2_6,Alveolar type 2,Neuroendocrine-like,provisional,3641
+D430_RLL_7A2_6,Ciliated,AT2-like,provisional,9
+D430_RLL_7A2_6,Ciliated,Ciliated-like,provisional,178
+D430_RLL_7A2_6,Ciliated,Club/secretory-like,provisional,162
+D430_RLL_7A2_6,Ciliated,Deuterosomal-like,provisional,109
+D430_RLL_7A2_6,Ciliated,Distal progenitor-like,provisional,45
+D430_RLL_7A2_6,Ciliated,Epithelial mixed/unresolved,provisional,3806
+D430_RLL_7A2_6,Ciliated,Epithelial unresolved,provisional,1195
+D430_RLL_7A2_6,Ciliated,Neuroendocrine-like,provisional,710
+D430_RLL_7A2_6,Erythroid,Erythroid,historical_not_reassigned,6337
+D430_RLL_7A2_6,Fibroblast,Fibroblast,historical_not_reassigned,16354
+D430_RLL_7A2_6,Macrophage,Macrophage,historical_not_reassigned,37498
+D430_RLL_7A2_6,Mesothelial,Mesothelial,historical_not_reassigned,17542
+D430_RLL_7A2_6,Neural (unresolved),Neural (unresolved),historical_not_reassigned,12162
+D430_RLL_7A2_6,Pericyte,Pericyte,historical_not_reassigned,5676
+D430_RLL_7A2_6,Schwann/nerve,Schwann/nerve,historical_not_reassigned,2315
+D430_RLL_7A2_6,Smooth muscle,Smooth muscle,historical_not_reassigned,9626
+D430_RLL_7A2_6,Vascular endothelial,Vascular endothelial,historical_not_reassigned,38074

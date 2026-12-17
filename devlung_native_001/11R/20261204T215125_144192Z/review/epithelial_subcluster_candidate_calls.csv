@@ -1,0 +1,207 @@
+group,candidate_label,top_program,relative_margin_log2,reason,n_cells,sample,auto_candidate_label,review_status
+D142_RLL_5B1_8::E0,Epithelial mixed/unresolved,Neuroendocrine-like,0.16332718167251992,competing signatures,3847,D142_RLL_5B1_8,Epithelial mixed/unresolved,provisional
+D142_RLL_5B1_8::E1,Epithelial mixed/unresolved,AT1-like,0.34866357197274234,competing signatures,2478,D142_RLL_5B1_8,Epithelial mixed/unresolved,provisional
+D142_RLL_5B1_8::E10,Airway progenitor-like,Airway progenitor-like,0.9023783992730863,provisional cluster-level relative enrichment,642,D142_RLL_5B1_8,Airway progenitor-like,provisional
+D142_RLL_5B1_8::E11,Epithelial mixed/unresolved,AT2-like,0.16432508071839957,competing signatures,550,D142_RLL_5B1_8,Epithelial mixed/unresolved,provisional
+D142_RLL_5B1_8::E12,Neuroendocrine-like,Neuroendocrine-like,0.45940021812968546,provisional cluster-level relative enrichment,504,D142_RLL_5B1_8,Neuroendocrine-like,provisional
+D142_RLL_5B1_8::E13,Epithelial mixed/unresolved,Airway progenitor-like,0.264502432272395,competing signatures,503,D142_RLL_5B1_8,Epithelial mixed/unresolved,provisional
+D142_RLL_5B1_8::E14,Basal-like,Basal-like,0.472544003966222,provisional cluster-level relative enrichment,452,D142_RLL_5B1_8,Basal-like,provisional
+D142_RLL_5B1_8::E15,Epithelial mixed/unresolved,Deuterosomal-like,0.2502225033168406,competing signatures,442,D142_RLL_5B1_8,Epithelial mixed/unresolved,provisional
+D142_RLL_5B1_8::E16,Epithelial mixed/unresolved,Ciliated-like,0.33323111800256366,competing signatures,417,D142_RLL_5B1_8,Epithelial mixed/unresolved,provisional
+D142_RLL_5B1_8::E17,Deuterosomal-like,Deuterosomal-like,0.4891218378973281,provisional cluster-level relative enrichment,370,D142_RLL_5B1_8,Deuterosomal-like,provisional
+D142_RLL_5B1_8::E18,Epithelial mixed/unresolved,Goblet-like,0.13726991710843855,competing signatures,345,D142_RLL_5B1_8,Epithelial mixed/unresolved,provisional
+D142_RLL_5B1_8::E19,Epithelial mixed/unresolved,Airway progenitor-like,0.003701675345282318,competing signatures,330,D142_RLL_5B1_8,Epithelial mixed/unresolved,provisional
+D142_RLL_5B1_8::E2,AT2-like,AT2-like,0.38324144866379284,provisional cluster-level relative enrichment,1465,D142_RLL_5B1_8,AT2-like,provisional
+D142_RLL_5B1_8::E20,Epithelial mixed/unresolved,Club/secretory-like,0.14576800857940697,competing signatures,310,D142_RLL_5B1_8,Epithelial mixed/unresolved,provisional
+D142_RLL_5B1_8::E21,Epithelial mixed/unresolved,Basal-like,0.25943819984955585,competing signatures,296,D142_RLL_5B1_8,Epithelial mixed/unresolved,provisional
+D142_RLL_5B1_8::E22,Epithelial mixed/unresolved,Basal-like,0.00524063939379682,competing signatures,295,D142_RLL_5B1_8,Epithelial mixed/unresolved,provisional
+D142_RLL_5B1_8::E23,Basal-like,Basal-like,0.36978680183397883,provisional cluster-level relative enrichment,291,D142_RLL_5B1_8,Basal-like,provisional
+D142_RLL_5B1_8::E24,Basal-like,Basal-like,0.5892602046510538,provisional cluster-level relative enrichment,255,D142_RLL_5B1_8,Basal-like,provisional
+D142_RLL_5B1_8::E25,Epithelial mixed/unresolved,AT1-like,0.04102773146992478,competing signatures,238,D142_RLL_5B1_8,Epithelial mixed/unresolved,provisional
+D142_RLL_5B1_8::E26,Deuterosomal-like,Deuterosomal-like,0.4680084784016783,provisional cluster-level relative enrichment,212,D142_RLL_5B1_8,Deuterosomal-like,provisional
+D142_RLL_5B1_8::E27,Club/secretory-like,Club/secretory-like,0.7498886063012611,provisional cluster-level relative enrichment,190,D142_RLL_5B1_8,Club/secretory-like,provisional
+D142_RLL_5B1_8::E28,Epithelial mixed/unresolved,Ciliated-like,0.25756714931184793,competing signatures,181,D142_RLL_5B1_8,Epithelial mixed/unresolved,provisional
+D142_RLL_5B1_8::E29,Deuterosomal-like,Deuterosomal-like,0.6939785406000407,provisional cluster-level relative enrichment,160,D142_RLL_5B1_8,Deuterosomal-like,provisional
+D142_RLL_5B1_8::E3,Epithelial mixed/unresolved,AT2-like,0.19821314148074398,competing signatures,1112,D142_RLL_5B1_8,Epithelial mixed/unresolved,provisional
+D142_RLL_5B1_8::E30,Epithelial mixed/unresolved,Ciliated-like,0.13783035952423184,competing signatures,147,D142_RLL_5B1_8,Epithelial mixed/unresolved,provisional
+D142_RLL_5B1_8::E31,Epithelial mixed/unresolved,Basal-like,0.0553192915323682,competing signatures,145,D142_RLL_5B1_8,Epithelial mixed/unresolved,provisional
+D142_RLL_5B1_8::E32,Deuterosomal-like,Deuterosomal-like,0.38649081607248337,provisional cluster-level relative enrichment,117,D142_RLL_5B1_8,Deuterosomal-like,provisional
+D142_RLL_5B1_8::E33,Goblet-like,Goblet-like,0.4913522643862007,provisional cluster-level relative enrichment,97,D142_RLL_5B1_8,Goblet-like,provisional
+D142_RLL_5B1_8::E34,Epithelial mixed/unresolved,Ciliated-like,0.33775827434821387,competing signatures,82,D142_RLL_5B1_8,Epithelial mixed/unresolved,provisional
+D142_RLL_5B1_8::E35,Basal-like,Basal-like,0.4535848798136872,provisional cluster-level relative enrichment,46,D142_RLL_5B1_8,Basal-like,provisional
+D142_RLL_5B1_8::E36,Epithelial mixed/unresolved,Club/secretory-like,0.23548327792947019,competing signatures,39,D142_RLL_5B1_8,Epithelial mixed/unresolved,provisional
+D142_RLL_5B1_8::E4,Epithelial mixed/unresolved,AT1-like,0.14229665847461725,competing signatures,887,D142_RLL_5B1_8,Epithelial mixed/unresolved,provisional
+D142_RLL_5B1_8::E5,Epithelial mixed/unresolved,AT2-like,0.0486929826511765,competing signatures,885,D142_RLL_5B1_8,Epithelial mixed/unresolved,provisional
+D142_RLL_5B1_8::E6,Epithelial unresolved,Goblet-like,0.0018547107868785995,no selective enrichment,842,D142_RLL_5B1_8,Epithelial unresolved,provisional
+D142_RLL_5B1_8::E7,Basal-like,Basal-like,0.40956293426238594,provisional cluster-level relative enrichment,704,D142_RLL_5B1_8,Basal-like,provisional
+D142_RLL_5B1_8::E8,AT2-like,AT2-like,0.6530457968339995,provisional cluster-level relative enrichment,680,D142_RLL_5B1_8,AT2-like,provisional
+D142_RLL_5B1_8::E9,Epithelial mixed/unresolved,Deuterosomal-like,0.16721280262195537,competing signatures,675,D142_RLL_5B1_8,Epithelial mixed/unresolved,provisional
+D430_RLL_7A2_6::E0,Epithelial mixed/unresolved,Ciliated-like,0.054409616563808494,competing signatures,6660,D430_RLL_7A2_6,Epithelial mixed/unresolved,provisional
+D430_RLL_7A2_6::E1,Epithelial mixed/unresolved,Ciliated-like,0.06011454211047029,competing signatures,4935,D430_RLL_7A2_6,Epithelial mixed/unresolved,provisional
+D430_RLL_7A2_6::E10,Epithelial mixed/unresolved,Club/secretory-like,0.22693814058327821,competing signatures,787,D430_RLL_7A2_6,Epithelial mixed/unresolved,provisional
+D430_RLL_7A2_6::E11,Epithelial unresolved,AT2-like,0.022219596960614388,no selective enrichment,717,D430_RLL_7A2_6,Epithelial unresolved,provisional
+D430_RLL_7A2_6::E12,Neuroendocrine-like,Neuroendocrine-like,1.1331889418408294,provisional cluster-level relative enrichment,671,D430_RLL_7A2_6,Neuroendocrine-like,provisional
+D430_RLL_7A2_6::E13,Epithelial unresolved,Distal progenitor-like,0.08883678469256773,no selective enrichment,654,D430_RLL_7A2_6,Epithelial unresolved,provisional
+D430_RLL_7A2_6::E14,Epithelial unresolved,AT1-like,0.0449731212600438,no selective enrichment,593,D430_RLL_7A2_6,Epithelial unresolved,provisional
+D430_RLL_7A2_6::E15,Distal progenitor-like,Distal progenitor-like,0.38124178833489597,provisional cluster-level relative enrichment,577,D430_RLL_7A2_6,Distal progenitor-like,provisional
+D430_RLL_7A2_6::E16,Epithelial unresolved,Distal progenitor-like,0.2619325540805353,no selective enrichment,541,D430_RLL_7A2_6,Epithelial unresolved,provisional
+D430_RLL_7A2_6::E17,Neuroendocrine-like,Neuroendocrine-like,0.6337042529285155,provisional cluster-level relative enrichment,532,D430_RLL_7A2_6,Neuroendocrine-like,provisional
+D430_RLL_7A2_6::E18,Epithelial mixed/unresolved,Club/secretory-like,0.16998293657953378,competing signatures,530,D430_RLL_7A2_6,Epithelial mixed/unresolved,provisional
+D430_RLL_7A2_6::E19,Epithelial mixed/unresolved,Airway progenitor-like,0.013604587496782616,competing signatures,529,D430_RLL_7A2_6,Epithelial mixed/unresolved,provisional
+D430_RLL_7A2_6::E2,Epithelial unresolved,Deuterosomal-like,0.02906643817173271,no selective enrichment,4180,D430_RLL_7A2_6,Epithelial unresolved,provisional
+D430_RLL_7A2_6::E20,Epithelial mixed/unresolved,Airway progenitor-like,0.023159622355323206,competing signatures,525,D430_RLL_7A2_6,Epithelial mixed/unresolved,provisional
+D430_RLL_7A2_6::E21,Epithelial mixed/unresolved,AT1-like,0.23536453489268233,competing signatures,515,D430_RLL_7A2_6,Epithelial mixed/unresolved,provisional
+D430_RLL_7A2_6::E22,Epithelial mixed/unresolved,Neuroendocrine-like,0.14597640779573234,competing signatures,496,D430_RLL_7A2_6,Epithelial mixed/unresolved,provisional
+D430_RLL_7A2_6::E23,Neuroendocrine-like,Neuroendocrine-like,1.3452387519922666,provisional cluster-level relative enrichment,496,D430_RLL_7A2_6,Neuroendocrine-like,provisional
+D430_RLL_7A2_6::E24,Ciliated-like,Ciliated-like,0.4726266307617754,provisional cluster-level relative enrichment,489,D430_RLL_7A2_6,Ciliated-like,provisional
+D430_RLL_7A2_6::E25,Epithelial unresolved,AT1-like,0.06700041066519152,no selective enrichment,470,D430_RLL_7A2_6,Epithelial unresolved,provisional
+D430_RLL_7A2_6::E26,Epithelial mixed/unresolved,Ciliated-like,0.11505610378328424,competing signatures,468,D430_RLL_7A2_6,Epithelial mixed/unresolved,provisional
+D430_RLL_7A2_6::E27,Club/secretory-like,Club/secretory-like,0.4323988060863655,provisional cluster-level relative enrichment,452,D430_RLL_7A2_6,Club/secretory-like,provisional
+D430_RLL_7A2_6::E28,Deuterosomal-like,Deuterosomal-like,0.7646574352395406,provisional cluster-level relative enrichment,449,D430_RLL_7A2_6,Deuterosomal-like,provisional
+D430_RLL_7A2_6::E29,Epithelial unresolved,AT2-like,0.06892812614870045,no selective enrichment,446,D430_RLL_7A2_6,Epithelial unresolved,provisional
+D430_RLL_7A2_6::E3,Epithelial unresolved,AT1-like,0.10709285892891754,no selective enrichment,1103,D430_RLL_7A2_6,Epithelial unresolved,provisional
+D430_RLL_7A2_6::E30,Epithelial mixed/unresolved,Club/secretory-like,0.24684052483163732,competing signatures,422,D430_RLL_7A2_6,Epithelial mixed/unresolved,provisional
+D430_RLL_7A2_6::E31,Epithelial mixed/unresolved,Ciliated-like,0.14898325439773819,competing signatures,409,D430_RLL_7A2_6,Epithelial mixed/unresolved,provisional
+D430_RLL_7A2_6::E32,Neuroendocrine-like,Neuroendocrine-like,1.01003620039959,provisional cluster-level relative enrichment,405,D430_RLL_7A2_6,Neuroendocrine-like,provisional
+D430_RLL_7A2_6::E33,Epithelial unresolved,AT2-like,0.28526746504186046,no selective enrichment,396,D430_RLL_7A2_6,Epithelial unresolved,provisional
+D430_RLL_7A2_6::E34,Neuroendocrine-like,Neuroendocrine-like,1.876824465879198,provisional cluster-level relative enrichment,396,D430_RLL_7A2_6,Neuroendocrine-like,provisional
+D430_RLL_7A2_6::E35,Neuroendocrine-like,Neuroendocrine-like,0.8471901503678585,provisional cluster-level relative enrichment,393,D430_RLL_7A2_6,Neuroendocrine-like,provisional
+D430_RLL_7A2_6::E36,Epithelial mixed/unresolved,Distal progenitor-like,0.24606221210542117,competing signatures,389,D430_RLL_7A2_6,Epithelial mixed/unresolved,provisional
+D430_RLL_7A2_6::E37,Epithelial mixed/unresolved,Club/secretory-like,0.19834125686111725,competing signatures,381,D430_RLL_7A2_6,Epithelial mixed/unresolved,provisional
+D430_RLL_7A2_6::E38,Neuroendocrine-like,Neuroendocrine-like,0.599980771151061,provisional cluster-level relative enrichment,372,D430_RLL_7A2_6,Neuroendocrine-like,provisional
+D430_RLL_7A2_6::E39,Epithelial mixed/unresolved,Goblet-like,0.12264673976973145,competing signatures,371,D430_RLL_7A2_6,Epithelial mixed/unresolved,provisional
+D430_RLL_7A2_6::E4,Epithelial unresolved,Distal progenitor-like,0.15382240984371143,no selective enrichment,1094,D430_RLL_7A2_6,Epithelial unresolved,provisional
+D430_RLL_7A2_6::E40,Neuroendocrine-like,Neuroendocrine-like,0.45545379578953704,provisional cluster-level relative enrichment,369,D430_RLL_7A2_6,Neuroendocrine-like,provisional
+D430_RLL_7A2_6::E41,Epithelial mixed/unresolved,Deuterosomal-like,0.11074720478106181,competing signatures,353,D430_RLL_7A2_6,Epithelial mixed/unresolved,provisional
+D430_RLL_7A2_6::E42,Epithelial unresolved,AT1-like,0.11875860733939014,no selective enrichment,344,D430_RLL_7A2_6,Epithelial unresolved,provisional
+D430_RLL_7A2_6::E43,Epithelial unresolved,Ciliated-like,0.03194286091897723,no selective enrichment,329,D430_RLL_7A2_6,Epithelial unresolved,provisional
+D430_RLL_7A2_6::E44,Epithelial unresolved,AT1-like,0.20303565298035728,no selective enrichment,327,D430_RLL_7A2_6,Epithelial unresolved,provisional
+D430_RLL_7A2_6::E45,Epithelial unresolved,AT2-like,0.20616694676262448,no selective enrichment,324,D430_RLL_7A2_6,Epithelial unresolved,provisional
+D430_RLL_7A2_6::E46,Neuroendocrine-like,Neuroendocrine-like,0.4923016508838459,provisional cluster-level relative enrichment,319,D430_RLL_7A2_6,Neuroendocrine-like,provisional
+D430_RLL_7A2_6::E47,Epithelial mixed/unresolved,Neuroendocrine-like,0.061116895275156236,competing signatures,283,D430_RLL_7A2_6,Epithelial mixed/unresolved,provisional
+D430_RLL_7A2_6::E48,Epithelial unresolved,AT2-like,0.12576676716690285,no selective enrichment,283,D430_RLL_7A2_6,Epithelial unresolved,provisional
+D430_RLL_7A2_6::E49,Ciliated-like,Ciliated-like,0.41866525516700964,provisional cluster-level relative enrichment,281,D430_RLL_7A2_6,Ciliated-like,provisional
+D430_RLL_7A2_6::E5,Epithelial mixed/unresolved,Ciliated-like,0.06221471221156161,competing signatures,916,D430_RLL_7A2_6,Epithelial mixed/unresolved,provisional
+D430_RLL_7A2_6::E50,Epithelial mixed/unresolved,Club/secretory-like,0.07798208868988543,competing signatures,277,D430_RLL_7A2_6,Epithelial mixed/unresolved,provisional
+D430_RLL_7A2_6::E51,Epithelial mixed/unresolved,Neuroendocrine-like,0.3497945247481209,competing signatures,275,D430_RLL_7A2_6,Epithelial mixed/unresolved,provisional
+D430_RLL_7A2_6::E52,Epithelial mixed/unresolved,AT1-like,0.025792066162987348,competing signatures,264,D430_RLL_7A2_6,Epithelial mixed/unresolved,provisional
+D430_RLL_7A2_6::E53,Epithelial unresolved,Distal progenitor-like,0.11249938228835368,no selective enrichment,263,D430_RLL_7A2_6,Epithelial unresolved,provisional
+D430_RLL_7A2_6::E54,Deuterosomal-like,Deuterosomal-like,0.8325025560712132,provisional cluster-level relative enrichment,247,D430_RLL_7A2_6,Deuterosomal-like,provisional
+D430_RLL_7A2_6::E55,Ciliated-like,Ciliated-like,0.35014606145383936,provisional cluster-level relative enrichment,242,D430_RLL_7A2_6,Ciliated-like,provisional
+D430_RLL_7A2_6::E56,Epithelial unresolved,AT2-like,0.1364748302414245,no selective enrichment,242,D430_RLL_7A2_6,Epithelial unresolved,provisional
+D430_RLL_7A2_6::E57,Club/secretory-like,Club/secretory-like,0.35087436096815483,provisional cluster-level relative enrichment,230,D430_RLL_7A2_6,Club/secretory-like,provisional
+D430_RLL_7A2_6::E58,Epithelial mixed/unresolved,Ciliated-like,0.02312844352892207,competing signatures,226,D430_RLL_7A2_6,Epithelial mixed/unresolved,provisional
+D430_RLL_7A2_6::E59,Epithelial mixed/unresolved,Airway progenitor-like,0.343679459227043,competing signatures,226,D430_RLL_7A2_6,Epithelial mixed/unresolved,provisional
+D430_RLL_7A2_6::E6,Epithelial unresolved,Neuroendocrine-like,0.006754585934099028,no selective enrichment,881,D430_RLL_7A2_6,Epithelial unresolved,provisional
+D430_RLL_7A2_6::E60,Neuroendocrine-like,Neuroendocrine-like,1.6731404754813333,provisional cluster-level relative enrichment,219,D430_RLL_7A2_6,Neuroendocrine-like,provisional
+D430_RLL_7A2_6::E61,Epithelial unresolved,AT2-like,0.3164101861829033,no selective enrichment,208,D430_RLL_7A2_6,Epithelial unresolved,provisional
+D430_RLL_7A2_6::E62,Epithelial unresolved,AT1-like,0.002240183761988382,no selective enrichment,203,D430_RLL_7A2_6,Epithelial unresolved,provisional
+D430_RLL_7A2_6::E63,Neuroendocrine-like,Neuroendocrine-like,0.7273845356849327,provisional cluster-level relative enrichment,179,D430_RLL_7A2_6,Neuroendocrine-like,provisional
+D430_RLL_7A2_6::E64,AT2-like,AT2-like,0.6692705710125386,provisional cluster-level relative enrichment,176,D430_RLL_7A2_6,AT2-like,provisional
+D430_RLL_7A2_6::E65,Epithelial unresolved,AT2-like,0.0326079980828977,no selective enrichment,168,D430_RLL_7A2_6,Epithelial unresolved,provisional
+D430_RLL_7A2_6::E66,Epithelial mixed/unresolved,Airway progenitor-like,0.08387617523902358,competing signatures,163,D430_RLL_7A2_6,Epithelial mixed/unresolved,provisional
+D430_RLL_7A2_6::E67,Epithelial unresolved,AT2-like,0.2826757033001808,no selective enrichment,153,D430_RLL_7A2_6,Epithelial unresolved,provisional
+D430_RLL_7A2_6::E68,Epithelial unresolved,AT2-like,0.5201649299681903,no selective enrichment,139,D430_RLL_7A2_6,Epithelial unresolved,provisional
+D430_RLL_7A2_6::E69,Club/secretory-like,Club/secretory-like,0.36690347079281826,provisional cluster-level relative enrichment,101,D430_RLL_7A2_6,Club/secretory-like,provisional
+D430_RLL_7A2_6::E7,Epithelial mixed/unresolved,AT1-like,0.2562115814898399,competing signatures,878,D430_RLL_7A2_6,Epithelial mixed/unresolved,provisional
+D430_RLL_7A2_6::E70,Ciliated-like,Ciliated-like,0.9950021860155954,provisional cluster-level relative enrichment,76,D430_RLL_7A2_6,Ciliated-like,provisional
+D430_RLL_7A2_6::E71,Club/secretory-like,Club/secretory-like,1.0286155371343848,provisional cluster-level relative enrichment,43,D430_RLL_7A2_6,Club/secretory-like,provisional
+D430_RLL_7A2_6::E72,Epithelial unresolved,,,insufficient marker support,28,D430_RLL_7A2_6,Epithelial unresolved,provisional
+D430_RLL_7A2_6::E73,Epithelial unresolved,,,insufficient marker support,26,D430_RLL_7A2_6,Epithelial unresolved,provisional
+D430_RLL_7A2_6::E74,Epithelial unresolved,,,insufficient marker support,23,D430_RLL_7A2_6,Epithelial unresolved,provisional
+D430_RLL_7A2_6::E75,Epithelial unresolved,,,insufficient marker support,21,D430_RLL_7A2_6,Epithelial unresolved,provisional
+D430_RLL_7A2_6::E8,Epithelial mixed/unresolved,Distal progenitor-like,0.2725610667229734,competing signatures,858,D430_RLL_7A2_6,Epithelial mixed/unresolved,provisional
+D430_RLL_7A2_6::E9,Epithelial mixed/unresolved,AT1-like,0.2603670114863542,competing signatures,847,D430_RLL_7A2_6,Epithelial mixed/unresolved,provisional
+D327_RLL_4A2_6::E0,Epithelial mixed/unresolved,Ciliated-like,0.33659515479138147,competing signatures,3404,D327_RLL_4A2_6,Epithelial mixed/unresolved,provisional
+D327_RLL_4A2_6::E1,Neuroendocrine-like,Neuroendocrine-like,0.764781315063553,provisional cluster-level relative enrichment,1900,D327_RLL_4A2_6,Neuroendocrine-like,provisional
+D327_RLL_4A2_6::E10,Epithelial mixed/unresolved,Distal progenitor-like,0.2717483698203932,competing signatures,571,D327_RLL_4A2_6,Epithelial mixed/unresolved,provisional
+D327_RLL_4A2_6::E11,Epithelial unresolved,AT1-like,0.2180767437016904,no selective enrichment,504,D327_RLL_4A2_6,Epithelial unresolved,provisional
+D327_RLL_4A2_6::E12,Epithelial unresolved,Distal progenitor-like,0.1184870517604569,no selective enrichment,485,D327_RLL_4A2_6,Epithelial unresolved,provisional
+D327_RLL_4A2_6::E13,Epithelial mixed/unresolved,Ciliated-like,0.08274383785497041,competing signatures,460,D327_RLL_4A2_6,Epithelial mixed/unresolved,provisional
+D327_RLL_4A2_6::E14,Epithelial mixed/unresolved,Club/secretory-like,0.01693890926424424,competing signatures,418,D327_RLL_4A2_6,Epithelial mixed/unresolved,provisional
+D327_RLL_4A2_6::E15,Epithelial unresolved,AT1-like,0.261683827112387,no selective enrichment,403,D327_RLL_4A2_6,Epithelial unresolved,provisional
+D327_RLL_4A2_6::E16,Distal progenitor-like,Distal progenitor-like,0.39509039652416805,provisional cluster-level relative enrichment,391,D327_RLL_4A2_6,Distal progenitor-like,provisional
+D327_RLL_4A2_6::E17,Neuroendocrine-like,Neuroendocrine-like,0.7862560467714501,provisional cluster-level relative enrichment,389,D327_RLL_4A2_6,Neuroendocrine-like,provisional
+D327_RLL_4A2_6::E18,Epithelial mixed/unresolved,Basal-like,0.1975329214052728,competing signatures,388,D327_RLL_4A2_6,Epithelial mixed/unresolved,provisional
+D327_RLL_4A2_6::E19,Epithelial unresolved,Basal-like,0.15733573584171395,no selective enrichment,377,D327_RLL_4A2_6,Epithelial unresolved,provisional
+D327_RLL_4A2_6::E2,Distal progenitor-like,Distal progenitor-like,0.3963608103262647,provisional cluster-level relative enrichment,864,D327_RLL_4A2_6,Distal progenitor-like,provisional
+D327_RLL_4A2_6::E20,Basal-like,Basal-like,1.1097483343964503,provisional cluster-level relative enrichment,333,D327_RLL_4A2_6,Basal-like,provisional
+D327_RLL_4A2_6::E21,Epithelial unresolved,AT2-like,0.14694798834462347,no selective enrichment,326,D327_RLL_4A2_6,Epithelial unresolved,provisional
+D327_RLL_4A2_6::E22,Epithelial unresolved,AT2-like,0.18293472594499127,no selective enrichment,297,D327_RLL_4A2_6,Epithelial unresolved,provisional
+D327_RLL_4A2_6::E23,Club/secretory-like,Club/secretory-like,0.44997720441604666,provisional cluster-level relative enrichment,274,D327_RLL_4A2_6,Club/secretory-like,provisional
+D327_RLL_4A2_6::E24,AT1-like,AT1-like,0.4264064673858107,provisional cluster-level relative enrichment,266,D327_RLL_4A2_6,AT1-like,provisional
+D327_RLL_4A2_6::E25,Epithelial mixed/unresolved,Airway progenitor-like,0.15117081438051416,competing signatures,238,D327_RLL_4A2_6,Epithelial mixed/unresolved,provisional
+D327_RLL_4A2_6::E26,Epithelial unresolved,Ciliated-like,0.3247944394990274,no selective enrichment,209,D327_RLL_4A2_6,Epithelial unresolved,provisional
+D327_RLL_4A2_6::E27,Epithelial unresolved,AT2-like,0.06567380815741301,no selective enrichment,206,D327_RLL_4A2_6,Epithelial unresolved,provisional
+D327_RLL_4A2_6::E28,Epithelial mixed/unresolved,Airway progenitor-like,0.2037373036431236,competing signatures,154,D327_RLL_4A2_6,Epithelial mixed/unresolved,provisional
+D327_RLL_4A2_6::E29,Goblet-like,Goblet-like,0.4090065974420264,provisional cluster-level relative enrichment,148,D327_RLL_4A2_6,Goblet-like,provisional
+D327_RLL_4A2_6::E3,Epithelial mixed/unresolved,Basal-like,0.10675019453661294,competing signatures,842,D327_RLL_4A2_6,Epithelial mixed/unresolved,provisional
+D327_RLL_4A2_6::E30,Epithelial mixed/unresolved,Ciliated-like,0.01236926245236425,competing signatures,121,D327_RLL_4A2_6,Epithelial mixed/unresolved,provisional
+D327_RLL_4A2_6::E31,Ciliated-like,Ciliated-like,0.6813702759470335,provisional cluster-level relative enrichment,92,D327_RLL_4A2_6,Ciliated-like,provisional
+D327_RLL_4A2_6::E32,Epithelial mixed/unresolved,AT2-like,0.2934736458288968,competing signatures,89,D327_RLL_4A2_6,Epithelial mixed/unresolved,provisional
+D327_RLL_4A2_6::E33,Epithelial unresolved,AT2-like,,no selective enrichment,81,D327_RLL_4A2_6,Epithelial unresolved,provisional
+D327_RLL_4A2_6::E34,Epithelial mixed/unresolved,Club/secretory-like,0.03092444215938961,competing signatures,80,D327_RLL_4A2_6,Epithelial mixed/unresolved,provisional
+D327_RLL_4A2_6::E35,AT1-like,AT1-like,0.6546575872978773,provisional cluster-level relative enrichment,76,D327_RLL_4A2_6,AT1-like,provisional
+D327_RLL_4A2_6::E36,Epithelial mixed/unresolved,AT1-like,0.26254037987879697,competing signatures,64,D327_RLL_4A2_6,Epithelial mixed/unresolved,provisional
+D327_RLL_4A2_6::E37,Epithelial unresolved,AT2-like,,no selective enrichment,31,D327_RLL_4A2_6,Epithelial unresolved,provisional
+D327_RLL_4A2_6::E38,AT2-like,AT2-like,,provisional cluster-level relative enrichment,31,D327_RLL_4A2_6,AT2-like,provisional
+D327_RLL_4A2_6::E4,Epithelial unresolved,AT1-like,0.26984315124369357,no selective enrichment,803,D327_RLL_4A2_6,Epithelial unresolved,provisional
+D327_RLL_4A2_6::E5,AT1-like,AT1-like,0.36368094518488187,provisional cluster-level relative enrichment,788,D327_RLL_4A2_6,AT1-like,provisional
+D327_RLL_4A2_6::E6,Epithelial mixed/unresolved,Distal progenitor-like,0.25427798518857625,competing signatures,772,D327_RLL_4A2_6,Epithelial mixed/unresolved,provisional
+D327_RLL_4A2_6::E7,Epithelial unresolved,AT1-like,0.16462302016505437,no selective enrichment,656,D327_RLL_4A2_6,Epithelial unresolved,provisional
+D327_RLL_4A2_6::E8,Neuroendocrine-like,Neuroendocrine-like,0.6063225275770081,provisional cluster-level relative enrichment,630,D327_RLL_4A2_6,Neuroendocrine-like,provisional
+D327_RLL_4A2_6::E9,Epithelial mixed/unresolved,AT2-like,0.3209548287886015,competing signatures,585,D327_RLL_4A2_6,Epithelial mixed/unresolved,provisional
+D194_RLL_5A2_6::E0,Epithelial mixed/unresolved,Ciliated-like,0.15341748037389613,competing signatures,5828,D194_RLL_5A2_6,Epithelial mixed/unresolved,provisional
+D194_RLL_5A2_6::E1,Epithelial mixed/unresolved,Basal-like,0.19019794692912284,competing signatures,4059,D194_RLL_5A2_6,Epithelial mixed/unresolved,provisional
+D194_RLL_5A2_6::E10,Epithelial mixed/unresolved,AT1-like,0.3378377469663879,competing signatures,937,D194_RLL_5A2_6,Epithelial mixed/unresolved,provisional
+D194_RLL_5A2_6::E11,Epithelial mixed/unresolved,Distal progenitor-like,0.014156781308482635,competing signatures,895,D194_RLL_5A2_6,Epithelial mixed/unresolved,provisional
+D194_RLL_5A2_6::E12,Epithelial mixed/unresolved,AT2-like,0.06676440503803482,competing signatures,893,D194_RLL_5A2_6,Epithelial mixed/unresolved,provisional
+D194_RLL_5A2_6::E13,Epithelial mixed/unresolved,Basal-like,0.2609117910869073,competing signatures,845,D194_RLL_5A2_6,Epithelial mixed/unresolved,provisional
+D194_RLL_5A2_6::E14,Epithelial mixed/unresolved,Airway progenitor-like,0.23073561678795895,competing signatures,839,D194_RLL_5A2_6,Epithelial mixed/unresolved,provisional
+D194_RLL_5A2_6::E15,Deuterosomal-like,Deuterosomal-like,0.4258829392264863,provisional cluster-level relative enrichment,806,D194_RLL_5A2_6,Deuterosomal-like,provisional
+D194_RLL_5A2_6::E16,Epithelial mixed/unresolved,Distal progenitor-like,0.11905976980499267,competing signatures,799,D194_RLL_5A2_6,Epithelial mixed/unresolved,provisional
+D194_RLL_5A2_6::E17,Epithelial mixed/unresolved,Club/secretory-like,0.10494782467243269,competing signatures,791,D194_RLL_5A2_6,Epithelial mixed/unresolved,provisional
+D194_RLL_5A2_6::E18,Epithelial unresolved,AT1-like,0.23482833598327074,no selective enrichment,784,D194_RLL_5A2_6,Epithelial unresolved,provisional
+D194_RLL_5A2_6::E19,Epithelial mixed/unresolved,Basal-like,0.018885776342835947,competing signatures,754,D194_RLL_5A2_6,Epithelial mixed/unresolved,provisional
+D194_RLL_5A2_6::E2,Neuroendocrine-like,Neuroendocrine-like,0.5276411610928122,provisional cluster-level relative enrichment,1821,D194_RLL_5A2_6,Neuroendocrine-like,provisional
+D194_RLL_5A2_6::E20,Epithelial mixed/unresolved,AT1-like,0.3083545286738022,competing signatures,716,D194_RLL_5A2_6,Epithelial mixed/unresolved,provisional
+D194_RLL_5A2_6::E21,Epithelial mixed/unresolved,AT2-like,0.12610636457210628,competing signatures,715,D194_RLL_5A2_6,Epithelial mixed/unresolved,provisional
+D194_RLL_5A2_6::E22,Deuterosomal-like,Deuterosomal-like,0.3682682208739575,provisional cluster-level relative enrichment,660,D194_RLL_5A2_6,Deuterosomal-like,provisional
+D194_RLL_5A2_6::E23,Epithelial mixed/unresolved,Distal progenitor-like,0.013441689080914698,competing signatures,628,D194_RLL_5A2_6,Epithelial mixed/unresolved,provisional
+D194_RLL_5A2_6::E24,Epithelial unresolved,Ciliated-like,0.11630463340813663,no selective enrichment,609,D194_RLL_5A2_6,Epithelial unresolved,provisional
+D194_RLL_5A2_6::E25,AT1-like,AT1-like,0.6029310026749023,provisional cluster-level relative enrichment,600,D194_RLL_5A2_6,AT1-like,provisional
+D194_RLL_5A2_6::E26,Epithelial unresolved,AT2-like,0.10239308085459753,no selective enrichment,596,D194_RLL_5A2_6,Epithelial unresolved,provisional
+D194_RLL_5A2_6::E27,Epithelial mixed/unresolved,Distal progenitor-like,0.2542069597597824,competing signatures,575,D194_RLL_5A2_6,Epithelial mixed/unresolved,provisional
+D194_RLL_5A2_6::E28,Epithelial unresolved,AT1-like,0.04779709248855349,no selective enrichment,574,D194_RLL_5A2_6,Epithelial unresolved,provisional
+D194_RLL_5A2_6::E29,Epithelial mixed/unresolved,AT2-like,0.04114118825882285,competing signatures,572,D194_RLL_5A2_6,Epithelial mixed/unresolved,provisional
+D194_RLL_5A2_6::E3,Epithelial unresolved,AT1-like,0.28868462983033266,no selective enrichment,1297,D194_RLL_5A2_6,Epithelial unresolved,provisional
+D194_RLL_5A2_6::E30,Epithelial unresolved,Distal progenitor-like,0.07504791461475496,no selective enrichment,567,D194_RLL_5A2_6,Epithelial unresolved,provisional
+D194_RLL_5A2_6::E31,Epithelial mixed/unresolved,Airway progenitor-like,0.11557337178965138,competing signatures,532,D194_RLL_5A2_6,Epithelial mixed/unresolved,provisional
+D194_RLL_5A2_6::E32,Epithelial mixed/unresolved,Basal-like,0.04003489164373658,competing signatures,529,D194_RLL_5A2_6,Epithelial mixed/unresolved,provisional
+D194_RLL_5A2_6::E33,Epithelial mixed/unresolved,AT1-like,0.024176734202623285,competing signatures,520,D194_RLL_5A2_6,Epithelial mixed/unresolved,provisional
+D194_RLL_5A2_6::E34,Epithelial mixed/unresolved,AT1-like,0.33223327386308243,competing signatures,460,D194_RLL_5A2_6,Epithelial mixed/unresolved,provisional
+D194_RLL_5A2_6::E35,Epithelial mixed/unresolved,AT1-like,0.28973225043043593,competing signatures,443,D194_RLL_5A2_6,Epithelial mixed/unresolved,provisional
+D194_RLL_5A2_6::E36,Club/secretory-like,Club/secretory-like,0.40852701716831713,provisional cluster-level relative enrichment,436,D194_RLL_5A2_6,Club/secretory-like,provisional
+D194_RLL_5A2_6::E37,Epithelial unresolved,Distal progenitor-like,0.09860784971267506,no selective enrichment,425,D194_RLL_5A2_6,Epithelial unresolved,provisional
+D194_RLL_5A2_6::E38,Epithelial mixed/unresolved,Basal-like,0.17604666962788834,competing signatures,421,D194_RLL_5A2_6,Epithelial mixed/unresolved,provisional
+D194_RLL_5A2_6::E39,Basal-like,Basal-like,0.5989582835435219,provisional cluster-level relative enrichment,383,D194_RLL_5A2_6,Basal-like,provisional
+D194_RLL_5A2_6::E4,Epithelial unresolved,AT1-like,0.10140304874723785,no selective enrichment,1245,D194_RLL_5A2_6,Epithelial unresolved,provisional
+D194_RLL_5A2_6::E40,Epithelial mixed/unresolved,Basal-like,0.13089002430447827,competing signatures,375,D194_RLL_5A2_6,Epithelial mixed/unresolved,provisional
+D194_RLL_5A2_6::E41,Basal-like,Basal-like,0.3543604179037789,provisional cluster-level relative enrichment,209,D194_RLL_5A2_6,Basal-like,provisional
+D194_RLL_5A2_6::E42,Epithelial mixed/unresolved,Basal-like,0.32730309867003105,competing signatures,204,D194_RLL_5A2_6,Epithelial mixed/unresolved,provisional
+D194_RLL_5A2_6::E43,Distal progenitor-like,Distal progenitor-like,0.3664259104069971,provisional cluster-level relative enrichment,181,D194_RLL_5A2_6,Distal progenitor-like,provisional
+D194_RLL_5A2_6::E44,Ciliated-like,Ciliated-like,0.6048468697649636,provisional cluster-level relative enrichment,175,D194_RLL_5A2_6,Ciliated-like,provisional
+D194_RLL_5A2_6::E45,Epithelial mixed/unresolved,Distal progenitor-like,0.13936073415793948,competing signatures,174,D194_RLL_5A2_6,Epithelial mixed/unresolved,provisional
+D194_RLL_5A2_6::E46,Epithelial mixed/unresolved,Ciliated-like,0.27195618555402024,competing signatures,153,D194_RLL_5A2_6,Epithelial mixed/unresolved,provisional
+D194_RLL_5A2_6::E47,Epithelial mixed/unresolved,Club/secretory-like,0.01997723542275942,competing signatures,102,D194_RLL_5A2_6,Epithelial mixed/unresolved,provisional
+D194_RLL_5A2_6::E48,Basal-like,Basal-like,0.6419208801693761,provisional cluster-level relative enrichment,74,D194_RLL_5A2_6,Basal-like,provisional
+D194_RLL_5A2_6::E49,Epithelial mixed/unresolved,Airway progenitor-like,0.1676565206165208,competing signatures,61,D194_RLL_5A2_6,Epithelial mixed/unresolved,provisional
+D194_RLL_5A2_6::E5,Epithelial mixed/unresolved,AT2-like,0.13815377604365575,competing signatures,1045,D194_RLL_5A2_6,Epithelial mixed/unresolved,provisional
+D194_RLL_5A2_6::E50,Basal-like,Basal-like,0.3680859345056311,provisional cluster-level relative enrichment,61,D194_RLL_5A2_6,Basal-like,provisional
+D194_RLL_5A2_6::E51,Epithelial unresolved,,,insufficient marker support,21,D194_RLL_5A2_6,Epithelial unresolved,provisional
+D194_RLL_5A2_6::E52,Epithelial unresolved,,,insufficient marker support,19,D194_RLL_5A2_6,Epithelial unresolved,provisional
+D194_RLL_5A2_6::E53,Epithelial unresolved,,,insufficient marker support,12,D194_RLL_5A2_6,Epithelial unresolved,provisional
+D194_RLL_5A2_6::E6,AT1-like,AT1-like,0.38572135905230076,provisional cluster-level relative enrichment,1045,D194_RLL_5A2_6,AT1-like,provisional
+D194_RLL_5A2_6::E7,Epithelial unresolved,Deuterosomal-like,0.07914781265664061,no selective enrichment,1011,D194_RLL_5A2_6,Epithelial unresolved,provisional
+D194_RLL_5A2_6::E8,AT1-like,AT1-like,0.4120126122968514,provisional cluster-level relative enrichment,1003,D194_RLL_5A2_6,AT1-like,provisional
+D194_RLL_5A2_6::E9,Epithelial mixed/unresolved,AT1-like,0.1474821199443339,competing signatures,945,D194_RLL_5A2_6,Epithelial mixed/unresolved,provisional

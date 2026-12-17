@@ -1,0 +1,14 @@
+Stage output: /host_root/nethome/reny28/Projects/ShortProject/LungDev_VisiumHD_example/tmp/lungdev_native_diffusion_v1/devlung_native_001/11G_pilot_epithelial/20261207T145149_768951Z
+        sample                method  n_cells  n_clusters  silhouette_method_embedding  raw_depth_eta2  anchor_ARI  anchor_NMI  seed_stability_ARI
+D142_RLL_5B1_8          raw_bin2cell   1223.0        13.0                     0.033577        0.026350    0.056721    0.157291            0.903527
+D142_RLL_5B1_8      spadiff_bin2cell   1223.0        14.0                     0.033577        0.031460    0.053970    0.156858            0.906442
+D142_RLL_5B1_8 spadiff_zero_bin2cell   1223.0        14.0                     0.033577        0.031460    0.053970    0.156858            0.906442
+D194_RLL_5A2_6          raw_bin2cell   1486.0        14.0                     0.088093        0.014382    0.009301    0.091735            0.933398
+D194_RLL_5A2_6      spadiff_bin2cell   1486.0        14.0                     0.094070        0.014322    0.009301    0.097062            0.945375
+D194_RLL_5A2_6 spadiff_zero_bin2cell   1486.0        14.0                     0.094070        0.014322    0.009301    0.097062            0.945375
+D327_RLL_4A2_6          raw_bin2cell   1252.0        14.0                     0.004192        0.012710    0.053354    0.105671            0.915701
+D327_RLL_4A2_6      spadiff_bin2cell   1252.0        14.0                     0.004671        0.014423    0.052686    0.094378            0.925070
+D327_RLL_4A2_6 spadiff_zero_bin2cell   1252.0        14.0                     0.004671        0.014423    0.052686    0.094378            0.925070
+D430_RLL_7A2_6          raw_bin2cell   1665.0        15.0                     0.085152        0.014313    0.010800    0.080053            0.949274
+D430_RLL_7A2_6      spadiff_bin2cell   1665.0        13.0                     0.083277        0.014340    0.010856    0.078965            0.944644
+D430_RLL_7A2_6 spadiff_zero_bin2cell   1665.0        13.0                     0.083277        0.014340    0.010856    0.078965            0.944644

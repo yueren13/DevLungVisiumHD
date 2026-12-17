@@ -1,0 +1,7 @@
+Stage output: /host_root/nethome/reny28/Projects/ShortProject/LungDev_VisiumHD_example/tmp/lungdev_native_diffusion_v1/devlung_native_001/11R/20261204T215125_144192Z
+Historical source: /host_root/nethome/reny28/Projects/ShortProject/LungDev_VisiumHD_example/tmp/lungdev_stardist_proseg_resolvi_v1/07B_chondrocyte_refinement/LungDev_leiden_0p5_preliminary_annotation_chondrocyte_refined.h5ad
+D142_RLL_5B1_8: H&E overlay unavailable: [Errno 2] No such file or directory: '/host_root/nethome/reny28/Projects/ShortProject/LungDev_VisiumHD_example/source_files/Sample_D142_RLL_5B1_8/outs/binned_outputs/square_002um/spatial/tissue_hires_image.png'
+D430_RLL_7A2_6: H&E overlay unavailable: [Errno 2] No such file or directory: '/host_root/nethome/reny28/Projects/ShortProject/LungDev_VisiumHD_example/source_files/Sample_D430_RLL_7A2_6/outs/binned_outputs/square_002um/spatial/tissue_hires_image.png'
+D327_RLL_4A2_6: H&E overlay unavailable: [Errno 2] No such file or directory: '/host_root/nethome/reny28/Projects/ShortProject/LungDev_VisiumHD_example/source_files/Sample_D327_RLL_4A2_6/outs/binned_outputs/square_002um/spatial/tissue_hires_image.png'
+D194_RLL_5A2_6: H&E overlay unavailable: [Errno 2] No such file or directory: '/host_root/nethome/reny28/Projects/ShortProject/LungDev_VisiumHD_example/source_files/Sample_D194_RLL_5A2_6/outs/binned_outputs/square_002um/spatial/tissue_hires_image.png'
+Frozen reference: e5a70111353ce70c8549 rows 623650

@@ -1,0 +1,51 @@
+{
+  "stage": "11D",
+  "version": "devlung-native-diffusion-v1.0",
+  "run_dir": "/host_root/nethome/reny28/Projects/ShortProject/LungDev_VisiumHD_example/tmp/lungdev_native_diffusion_v1/devlung_native_001/11D/20261205T042650_134031Z",
+  "status": "complete",
+  "started_utc": "20261205T042650_134031Z",
+  "config_sha256": "060f1f13c27a5a64a535079d9d5efb3e3f8afe1efa49d796a665683034179bee",
+  "jobs": [
+    {
+      "name": "stock_sparse_equivalence",
+      "status": "complete",
+      "reason": "",
+      "return_code": 0,
+      "wall_seconds": 196.8218954979966,
+      "peak_aggregate_rss_gib": 0.3712272644042969,
+      "sampled_peak_pss_gib": 0.1833953857421875,
+      "sampled_peak_gpu_mib": 0,
+      "job_dir": "/host_root/nethome/reny28/Projects/ShortProject/LungDev_VisiumHD_example/tmp/lungdev_native_diffusion_v1/devlung_native_001/11D/20261205T042650_134031Z/jobs/stock_sparse_equivalence",
+      "worker_result": {
+        "status": "complete",
+        "checks": [
+          {
+            "max_abs_difference": 0.0,
+            "l1_difference": 0.0,
+            "n_different_entries": 0,
+            "max_absolute_value": 3.999995231628418,
+            "steps": 0,
+            "tolerance": 0.002009997615814209,
+            "pass": true
+          },
+          {
+            "max_abs_difference": 0.0,
+            "l1_difference": 0.0,
+            "n_different_entries": 0,
+            "max_absolute_value": 3.999995231628418,
+            "steps": 3,
+            "tolerance": 0.002009997615814209,
+            "pass": true
+          }
+        ],
+        "upstream": {
+          "core_sha256": "6f6d144fa773e83283fb83a92368e8bb2dbcd295f5b71587c041b78db402bfad",
+          "deposition_sha256": "f901643c2d7e1321c47fa0ffb0665be2ea921423048c3fbcdf81094f48ee086f",
+          "public_api_sha256": "39fc7b5ca4307993f1b489f5ae9b6b27aabaca9ff94c2545cbb87abf3a14de35",
+          "version": "1.0.0"
+        }
+      }
+    }
+  ],
+  "elapsed_seconds": 197.1863918559975
+}

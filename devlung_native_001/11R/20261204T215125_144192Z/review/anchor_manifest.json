@@ -1,0 +1,70 @@
+{
+  "anchor_id": "e5a70111353ce70c8549",
+  "source": {
+    "path": "/host_root/nethome/reny28/Projects/ShortProject/LungDev_VisiumHD_example/tmp/lungdev_stardist_proseg_resolvi_v1/07B_chondrocyte_refinement/LungDev_leiden_0p5_preliminary_annotation_chondrocyte_refined.h5ad",
+    "size": 1406539902,
+    "mtime_ns": 1788438915000000000
+  },
+  "anchor_settings": {
+    "execute": true,
+    "cluster_column": "leiden_0p5",
+    "umap_key": "X_umap",
+    "subcluster_epithelial": true,
+    "n_hvg": 2000,
+    "n_pcs": 40,
+    "n_neighbors": 15,
+    "resolution": 0.6,
+    "min_raw_umis": 1,
+    "min_genes": 1,
+    "min_cluster_size": 30,
+    "min_marker_umis": 15,
+    "min_marker_genes_detected": 2,
+    "score_margin": 0.35,
+    "min_signature_relative_score": 1.25,
+    "seed": 17,
+    "respiratory_types": [
+      "Alveolar type 1",
+      "Alveolar type 2",
+      "Ciliated"
+    ],
+    "label_overrides": {},
+    "backend": "cpu",
+    "development_stage_by_sample": {}
+  },
+  "n_cells": 623650,
+  "cell_table": {
+    "path": "/host_root/nethome/reny28/Projects/ShortProject/LungDev_VisiumHD_example/tmp/lungdev_native_diffusion_v1/devlung_native_001/11R/20261204T215125_144192Z/data/proseg_anchor_cells.parquet",
+    "size": 35783101,
+    "mtime_ns": 1796421626000000000
+  },
+  "label_semantics": "provisional raw-marker-supported respiratory refinements on historical annotated cohort; other labels unchanged; not ground truth",
+  "original_umap_key": "X_umap",
+  "source_raw_h5ad": {
+    "D142_RLL_5B1_8": {
+      "path": "/host_root/nethome/reny28/Projects/ShortProject/LungDev_VisiumHD_example/tmp/lungdev_stardist_proseg_resolvi_v1/02_proseg/D142_RLL_5B1_8/D142_RLL_5B1_8_proseg_qcclass_cdata.h5ad",
+      "size": 56812358,
+      "mtime_ns": 1787222495000000000
+    },
+    "D430_RLL_7A2_6": {
+      "path": "/host_root/nethome/reny28/Projects/ShortProject/LungDev_VisiumHD_example/tmp/lungdev_stardist_proseg_resolvi_v1/02_proseg/D430_RLL_7A2_6/D430_RLL_7A2_6_proseg_qcclass_cdata.h5ad",
+      "size": 120840830,
+      "mtime_ns": 1787224694000000000
+    },
+    "D327_RLL_4A2_6": {
+      "path": "/host_root/nethome/reny28/Projects/ShortProject/LungDev_VisiumHD_example/tmp/lungdev_stardist_proseg_resolvi_v1/02_proseg/D327_RLL_4A2_6/D327_RLL_4A2_6_proseg_qcclass_cdata.h5ad",
+      "size": 105484705,
+      "mtime_ns": 1787227177000000000
+    },
+    "D194_RLL_5A2_6": {
+      "path": "/host_root/nethome/reny28/Projects/ShortProject/LungDev_VisiumHD_example/tmp/lungdev_stardist_proseg_resolvi_v1/02_proseg/D194_RLL_5A2_6/D194_RLL_5A2_6_proseg_qcclass_cdata.h5ad",
+      "size": 88573912,
+      "mtime_ns": 1787229381000000000
+    }
+  },
+  "signature_sha256": "8dccc100136d505c0ab8ccb9a5e5b9274846a3c7fff4df30d0d4c3bc550c6fc7",
+  "all_proseg_spatial_table": {
+    "path": "/host_root/nethome/reny28/Projects/ShortProject/LungDev_VisiumHD_example/tmp/lungdev_native_diffusion_v1/devlung_native_001/11R/20261204T215125_144192Z/data/all_proseg_spatial_reference.parquet",
+    "size": 21207709,
+    "mtime_ns": 1796421666000000000
+  }
+}

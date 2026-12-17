@@ -1,0 +1,10 @@
+{
+  "stage": "11A",
+  "version": "devlung-native-diffusion-v1.0",
+  "run_dir": "/host_root/nethome/reny28/Projects/ShortProject/LungDev_VisiumHD_example/tmp/lungdev_native_diffusion_v1/devlung_native_001/11A/20261204T220233_900718Z",
+  "status": "complete",
+  "started_utc": "20261204T220233_900718Z",
+  "config_sha256": "060f1f13c27a5a64a535079d9d5efb3e3f8afe1efa49d796a665683034179bee",
+  "jobs": [],
+  "elapsed_seconds": 499.1068844689871
+}

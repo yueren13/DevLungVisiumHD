@@ -1,0 +1,36 @@
+{
+  "bundle": "/host_root/nethome/reny28/Projects/ShortProject/LungDev_VisiumHD_example/tmp/lungdev_native_diffusion_v1/devlung_native_001/11B_pilot/20261205T034811_224427Z/data/D194_RLL_5A2_6",
+  "assignment_run": "/host_root/nethome/reny28/Projects/ShortProject/LungDev_VisiumHD_example/tmp/lungdev_native_diffusion_v1/devlung_native_001/11B_pilot/20261205T034811_224427Z",
+  "profiles": {
+    "legacy_like": {
+      "gene_reach_um": 16,
+      "global_reach_um": 24,
+      "bandwidth_um": 12,
+      "deposition_sigma_um": 0.7,
+      "eta_ref": 0.0001,
+      "eta_reference_span_um": 512
+    },
+    "local_narrow": {
+      "gene_reach_um": 8,
+      "global_reach_um": 12,
+      "bandwidth_um": 6,
+      "deposition_sigma_um": 0.35,
+      "eta_ref": 0.0001,
+      "eta_reference_span_um": 512
+    },
+    "local_move": {
+      "gene_reach_um": 8,
+      "global_reach_um": 12,
+      "bandwidth_um": 6,
+      "deposition_sigma_um": 0.35,
+      "eta_ref": 0.0004,
+      "eta_reference_span_um": 512
+    }
+  },
+  "successful_profiles": [
+    "legacy_like",
+    "local_move",
+    "local_narrow"
+  ],
+  "failed_profiles": []
+}

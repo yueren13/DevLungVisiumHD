@@ -1,0 +1,9 @@
+Stage output: /host_root/nethome/reny28/Projects/ShortProject/LungDev_VisiumHD_example/tmp/lungdev_native_diffusion_v1/devlung_native_001/11D/20261205T042650_134031Z
+Launching stock_sparse_equivalence; time cap 60 min; RSS cap 513.4 GiB. Log: /host_root/nethome/reny28/Projects/ShortProject/LungDev_VisiumHD_example/tmp/lungdev_native_diffusion_v1/devlung_native_001/11D/20261205T042650_134031Z/jobs/stock_sparse_equivalence/worker.log
+  stock_sparse_equivalence: 0.5 min; aggregate RSS 0.25 GiB
+  stock_sparse_equivalence: 1.0 min; aggregate RSS 0.25 GiB
+  stock_sparse_equivalence: 1.5 min; aggregate RSS 0.25 GiB
+  stock_sparse_equivalence: 2.0 min; aggregate RSS 0.26 GiB
+  stock_sparse_equivalence: 2.5 min; aggregate RSS 0.26 GiB
+  stock_sparse_equivalence: 3.0 min; aggregate RSS 0.26 GiB
+stock_sparse_equivalence complete  3.28 min
