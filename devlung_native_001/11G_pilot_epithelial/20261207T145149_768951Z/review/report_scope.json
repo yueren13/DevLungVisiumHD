@@ -1,0 +1,45 @@
+{
+  "native_run": "/host_root/nethome/reny28/Projects/ShortProject/LungDev_VisiumHD_example/tmp/lungdev_native_diffusion_v1/devlung_native_001/11E_pilot/20261205T043044_810060Z",
+  "samples_requested": [
+    "D142_RLL_5B1_8",
+    "D430_RLL_7A2_6",
+    "D327_RLL_4A2_6",
+    "D194_RLL_5A2_6"
+  ],
+  "samples_complete": [
+    "D142_RLL_5B1_8",
+    "D430_RLL_7A2_6",
+    "D327_RLL_4A2_6",
+    "D194_RLL_5A2_6"
+  ],
+  "blocked": [],
+  "cohort": "epithelial",
+  "tier": "pilot",
+  "settings": {
+    "execute": false,
+    "tier": "pilot",
+    "cohort": "epithelial",
+    "n_hvg": 2000,
+    "n_pcs": 40,
+    "n_neighbors": 15,
+    "resolutions": [
+      0.4,
+      0.6,
+      0.8,
+      1.0
+    ],
+    "seeds": [
+      17,
+      29,
+      43
+    ],
+    "primary_resolution": 0.6,
+    "min_raw_umis": 1,
+    "min_cells": 50,
+    "min_corrected_mass": 1e-06,
+    "backend": "cpu",
+    "include_proseg": true,
+    "include_resolvi_latent": true
+  },
+  "anchor_id": "e5a70111353ce70c8549"
+}

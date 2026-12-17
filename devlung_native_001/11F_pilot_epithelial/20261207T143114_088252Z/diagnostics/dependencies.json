@@ -1,0 +1,12 @@
+{
+  "11E": "/host_root/nethome/reny28/Projects/ShortProject/LungDev_VisiumHD_example/tmp/lungdev_native_diffusion_v1/devlung_native_001/11E_pilot/20261205T043044_810060Z",
+  "assignment_run": "/host_root/nethome/reny28/Projects/ShortProject/LungDev_VisiumHD_example/tmp/lungdev_native_diffusion_v1/devlung_native_001/11B_pilot/20261205T034811_224427Z",
+  "tier": "pilot",
+  "samples": [
+    "D142_RLL_5B1_8",
+    "D430_RLL_7A2_6",
+    "D327_RLL_4A2_6",
+    "D194_RLL_5A2_6"
+  ],
+  "cohort": "epithelial"
+}

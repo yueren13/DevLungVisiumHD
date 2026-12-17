@@ -1,0 +1,22 @@
+Stage output: /host_root/nethome/reny28/Projects/ShortProject/LungDev_VisiumHD_example/tmp/lungdev_native_diffusion_v1/devlung_native_001/11A/20261204T220233_900718Z
+H&E preview unavailable: D142_RLL_5B1_8 FileNotFoundError [Errno 2] No such file or directory: '/host_root/nethome/reny28/Projects/ShortProject/LungDev_VisiumHD_example/source_files/Sample_D142_RLL_5B1_8/outs/binned_outputs/square_002um/spatial/tissue_hires_image.png'
+H&E preview unavailable: D430_RLL_7A2_6 FileNotFoundError [Errno 2] No such file or directory: '/host_root/nethome/reny28/Projects/ShortProject/LungDev_VisiumHD_example/source_files/Sample_D430_RLL_7A2_6/outs/binned_outputs/square_002um/spatial/tissue_hires_image.png'
+H&E preview unavailable: D327_RLL_4A2_6 FileNotFoundError [Errno 2] No such file or directory: '/host_root/nethome/reny28/Projects/ShortProject/LungDev_VisiumHD_example/source_files/Sample_D327_RLL_4A2_6/outs/binned_outputs/square_002um/spatial/tissue_hires_image.png'
+H&E preview unavailable: D194_RLL_5A2_6 FileNotFoundError [Errno 2] No such file or directory: '/host_root/nethome/reny28/Projects/ShortProject/LungDev_VisiumHD_example/source_files/Sample_D194_RLL_5A2_6/outs/binned_outputs/square_002um/spatial/tissue_hires_image.png'
+        sample         tier  n_fit_bins  fraction_capture  n_prior_epi_core
+D142_RLL_5B1_8        pilot      409600          0.036498              1226
+D142_RLL_5B1_8 intermediate     1327104          0.118254              2519
+D142_RLL_5B1_8        third     3717184          0.331226              7812
+D142_RLL_5B1_8         half     5607424          0.499659             11092
+D430_RLL_7A2_6        pilot      409600          0.036498              1683
+D430_RLL_7A2_6 intermediate     1327104          0.118254              4168
+D430_RLL_7A2_6        third     3717184          0.331226             12249
+D430_RLL_7A2_6         half     5607424          0.499659             18953
+D327_RLL_4A2_6        pilot      409600          0.036498              1267
+D327_RLL_4A2_6 intermediate     1327104          0.118254              2919
+D327_RLL_4A2_6        third     3717184          0.331226              6888
+D327_RLL_4A2_6         half     5607424          0.499659             10531
+D194_RLL_5A2_6        pilot      409600          0.036498              1516
+D194_RLL_5A2_6 intermediate     1327104          0.118254              4645
+D194_RLL_5A2_6        third     3717184          0.331226             12948
+D194_RLL_5A2_6         half     5607424          0.499659             19344

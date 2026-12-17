@@ -1,0 +1,16 @@
+Traceback (most recent call last):
+  File "/home/domino/reny28/Projects/ShortProject/LungDev_VisiumHD_example/code/python/DevLung_Native_Diffusion_v1/run_stages.py", line 114, in run
+    elif step=='11D':validation_stage(c,st)
+  File "/home/domino/reny28/Projects/ShortProject/LungDev_VisiumHD_example/code/python/DevLung_Native_Diffusion_v1/run_stages.py", line 45, in validation_stage
+    d=require_complete(c,'11B_pilot');cal=require_calibration(c);cfg=c['validation'];name=c['native']['profile'];profile=c['calibration']['profiles'][name];m=read_json(cal/'data/calibration_manifest.json')
+  File "/home/domino/reny28/Projects/ShortProject/LungDev_VisiumHD_example/code/python/DevLung_Native_Diffusion_v1/native_common.py", line 33, in require_complete
+    p=pointer(c,stage);status=read_json(p/'diagnostics/status.json')
+  File "/home/domino/reny28/Projects/ShortProject/LungDev_VisiumHD_example/code/python/DevLung_Native_Diffusion_v1/stage_io.py", line 40, in pointer
+    p=run_root(c)/stage/(which+'.json'); o=read_json(p); d=Path(o['run_dir']);
+  File "/home/domino/reny28/Projects/ShortProject/LungDev_VisiumHD_example/code/python/DevLung_Native_Diffusion_v1/stage_io.py", line 21, in read_json
+    def read_json(path): return json.loads(Path(path).read_text())
+  File "/opt/tbio/domino_202310/binaries/python-3.10.6/lib/python3.10/pathlib.py", line 1134, in read_text
+    with self.open(mode='r', encoding=encoding, errors=errors) as f:
+  File "/opt/tbio/domino_202310/binaries/python-3.10.6/lib/python3.10/pathlib.py", line 1119, in open
+    return self._accessor.open(self, mode, buffering, encoding, errors,
+FileNotFoundError: [Errno 2] No such file or directory: '/host_root/nethome/reny28/Projects/ShortProject/LungDev_VisiumHD_example/tmp/lungdev_native_diffusion_v1/devlung_native_001/11B_pilot/latest_success.json'

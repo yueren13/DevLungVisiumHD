@@ -1,0 +1,10 @@
+Stage output: /host_root/nethome/reny28/Projects/ShortProject/LungDev_VisiumHD_example/tmp/lungdev_native_diffusion_v1/devlung_native_001/11C/20261205T042346_148139Z
+Launching legacy_like; time cap 60 min; RSS cap 513.1 GiB. Log: /host_root/nethome/reny28/Projects/ShortProject/LungDev_VisiumHD_example/tmp/lungdev_native_diffusion_v1/devlung_native_001/11C/20261205T042346_148139Z/jobs/legacy_like/worker.log
+  legacy_like: 0.5 min; aggregate RSS 0.69 GiB
+legacy_like complete  0.84 min
+Launching local_narrow; time cap 60 min; RSS cap 513.3 GiB. Log: /host_root/nethome/reny28/Projects/ShortProject/LungDev_VisiumHD_example/tmp/lungdev_native_diffusion_v1/devlung_native_001/11C/20261205T042346_148139Z/jobs/local_narrow/worker.log
+  local_narrow: 0.5 min; aggregate RSS 1.03 GiB
+local_narrow complete  0.70 min
+Launching local_move; time cap 60 min; RSS cap 513.3 GiB. Log: /host_root/nethome/reny28/Projects/ShortProject/LungDev_VisiumHD_example/tmp/lungdev_native_diffusion_v1/devlung_native_001/11C/20261205T042346_148139Z/jobs/local_move/worker.log
+  local_move: 0.5 min; aggregate RSS 1.02 GiB
+local_move complete  0.70 min

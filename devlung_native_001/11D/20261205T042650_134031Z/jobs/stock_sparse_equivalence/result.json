@@ -1,0 +1,29 @@
+{
+  "status": "complete",
+  "checks": [
+    {
+      "max_abs_difference": 0.0,
+      "l1_difference": 0.0,
+      "n_different_entries": 0,
+      "max_absolute_value": 3.999995231628418,
+      "steps": 0,
+      "tolerance": 0.002009997615814209,
+      "pass": true
+    },
+    {
+      "max_abs_difference": 0.0,
+      "l1_difference": 0.0,
+      "n_different_entries": 0,
+      "max_absolute_value": 3.999995231628418,
+      "steps": 3,
+      "tolerance": 0.002009997615814209,
+      "pass": true
+    }
+  ],
+  "upstream": {
+    "core_sha256": "6f6d144fa773e83283fb83a92368e8bb2dbcd295f5b71587c041b78db402bfad",
+    "deposition_sha256": "f901643c2d7e1321c47fa0ffb0665be2ea921423048c3fbcdf81094f48ee086f",
+    "public_api_sha256": "39fc7b5ca4307993f1b489f5ae9b6b27aabaca9ff94c2545cbb87abf3a14de35",
+    "version": "1.0.0"
+  }
+}

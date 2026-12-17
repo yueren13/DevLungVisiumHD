@@ -1,0 +1,199 @@
+{
+  "name": "D430_RLL_7A2_6",
+  "action": "native",
+  "profile_name": "local_narrow",
+  "profile": {
+    "gene_reach_um": 8,
+    "global_reach_um": 12,
+    "bandwidth_um": 6,
+    "deposition_sigma_um": 0.35,
+    "eta_ref": 0.0001,
+    "eta_reference_span_um": 512
+  },
+  "bundle": "/host_root/nethome/reny28/Projects/ShortProject/LungDev_VisiumHD_example/tmp/lungdev_native_diffusion_v1/devlung_native_001/11B_pilot/20261205T034811_224427Z/data/D430_RLL_7A2_6",
+  "steps": 15,
+  "workers": 8,
+  "validation_report": "/host_root/nethome/reny28/Projects/ShortProject/LungDev_VisiumHD_example/tmp/lungdev_native_diffusion_v1/devlung_native_001/11D/20261205T042650_134031Z/data/validated_backend.json",
+  "review": "/host_root/nethome/reny28/Projects/ShortProject/LungDev_VisiumHD_example/tmp/lungdev_native_diffusion_v1/devlung_native_001/11E_pilot/20261205T043044_810060Z/review/D430_RLL_7A2_6",
+  "output": "/host_root/nethome/reny28/Projects/ShortProject/LungDev_VisiumHD_example/tmp/lungdev_native_diffusion_v1/devlung_native_001/11E_pilot/20261205T043044_810060Z/data/D430_RLL_7A2_6",
+  "jobdir": "/host_root/nethome/reny28/Projects/ShortProject/LungDev_VisiumHD_example/tmp/lungdev_native_diffusion_v1/devlung_native_001/11E_pilot/20261205T043044_810060Z/jobs/D430_RLL_7A2_6",
+  "config": {
+    "schema_version": 1,
+    "run_id": "devlung_native_001",
+    "project_root": "/host_root/nethome/reny28/Projects/ShortProject/LungDev_VisiumHD_example",
+    "existing_pipeline_root": "/host_root/nethome/reny28/Projects/ShortProject/LungDev_VisiumHD_example/tmp/lungdev_stardist_proseg_resolvi_v1",
+    "experiment_root": "/host_root/nethome/reny28/Projects/ShortProject/LungDev_VisiumHD_example/tmp/lungdev_native_diffusion_v1",
+    "sample_ids": [
+      "D142_RLL_5B1_8",
+      "D430_RLL_7A2_6",
+      "D327_RLL_4A2_6",
+      "D194_RLL_5A2_6"
+    ],
+    "pilot_samples": [
+      "D142_RLL_5B1_8",
+      "D430_RLL_7A2_6",
+      "D327_RLL_4A2_6",
+      "D194_RLL_5A2_6"
+    ],
+    "resource_sample": "D194_RLL_5A2_6",
+    "sample_overrides": {},
+    "limits": {
+      "max_dense_output_gib": 12,
+      "max_native_particles": 100000000,
+      "max_fit_bins": 6000000,
+      "max_stock_bins": 80000,
+      "max_sparse_output_gib": 100,
+      "max_job_ram_fraction": 0.7,
+      "max_mex_nnz": 400000000,
+      "max_return_file_mib": 12,
+      "max_return_zip_mib": 40
+    },
+    "historical_annotation": "07B_chondrocyte_refinement/LungDev_leiden_0p5_preliminary_annotation_chondrocyte_refined.h5ad",
+    "anchor": {
+      "execute": true,
+      "cluster_column": "leiden_0p5",
+      "umap_key": "X_umap",
+      "subcluster_epithelial": true,
+      "n_hvg": 2000,
+      "n_pcs": 40,
+      "n_neighbors": 15,
+      "resolution": 0.6,
+      "min_raw_umis": 1,
+      "min_genes": 1,
+      "min_cluster_size": 30,
+      "min_marker_umis": 15,
+      "min_marker_genes_detected": 2,
+      "score_margin": 0.35,
+      "min_signature_relative_score": 1.25,
+      "seed": 17,
+      "respiratory_types": [
+        "Alveolar type 1",
+        "Alveolar type 2",
+        "Ciliated"
+      ],
+      "label_overrides": {},
+      "backend": "cpu",
+      "development_stage_by_sample": {}
+    },
+    "regions": {
+      "tiers": [
+        "pilot",
+        "intermediate",
+        "third",
+        "half"
+      ],
+      "core_um": {
+        "pilot": 1024,
+        "intermediate": 2048
+      },
+      "halo_um": 128,
+      "candidate_step_um": 128,
+      "min_tissue_fraction": 0.2,
+      "min_epi_cells": 50,
+      "manual_centers_array_rc": {},
+      "fit_fraction": {
+        "third": 0.3333333333333333,
+        "half": 0.5
+      }
+    },
+    "assignment": {
+      "execute": false,
+      "tier": "pilot",
+      "max_bin_distance": 2,
+      "k": 4,
+      "min_tissue_fraction": 0.5,
+      "keep_scope": "qc_keep_only",
+      "disable_secondary_labels": true,
+      "disable_destripe": true
+    },
+    "calibration": {
+      "execute": false,
+      "sample": "D194_RLL_5A2_6",
+      "crop_um": 256,
+      "steps": 5,
+      "workers": 8,
+      "profiles": {
+        "legacy_like": {
+          "gene_reach_um": 16,
+          "global_reach_um": 24,
+          "bandwidth_um": 12,
+          "deposition_sigma_um": 0.7,
+          "eta_ref": 0.0001,
+          "eta_reference_span_um": 512
+        },
+        "local_narrow": {
+          "gene_reach_um": 8,
+          "global_reach_um": 12,
+          "bandwidth_um": 6,
+          "deposition_sigma_um": 0.35,
+          "eta_ref": 0.0001,
+          "eta_reference_span_um": 512
+        },
+        "local_move": {
+          "gene_reach_um": 8,
+          "global_reach_um": 12,
+          "bandwidth_um": 6,
+          "deposition_sigma_um": 0.35,
+          "eta_ref": 0.0004,
+          "eta_reference_span_um": 512
+        }
+      }
+    },
+    "validation": {
+      "execute": false,
+      "sample": "D194_RLL_5A2_6",
+      "crop_um": 128,
+      "steps": 3,
+      "workers": 2,
+      "rtol": 0.0005,
+      "atol": 1e-05
+    },
+    "native": {
+      "execute": false,
+      "tier": "pilot",
+      "samples": [
+        "D142_RLL_5B1_8",
+        "D430_RLL_7A2_6",
+        "D327_RLL_4A2_6",
+        "D194_RLL_5A2_6"
+      ],
+      "profile": "local_narrow",
+      "steps": 15,
+      "workers": 8,
+      "timeout_minutes": 240,
+      "acknowledge_large_region": false,
+      "write_h5ad": false,
+      "mass_rtol": 0.0005,
+      "mass_atol": 0.002,
+      "max_mass_weighted_p95_displacement_um": 20.0,
+      "allow_excess_displacement": false,
+      "resume_from": null
+    },
+    "clustering": {
+      "execute": false,
+      "tier": "pilot",
+      "cohort": "epithelial",
+      "n_hvg": 2000,
+      "n_pcs": 40,
+      "n_neighbors": 15,
+      "resolutions": [
+        0.4,
+        0.6,
+        0.8,
+        1.0
+      ],
+      "seeds": [
+        17,
+        29,
+        43
+      ],
+      "primary_resolution": 0.6,
+      "min_raw_umis": 1,
+      "min_cells": 50,
+      "min_corrected_mass": 1e-06,
+      "backend": "cpu",
+      "include_proseg": true,
+      "include_resolvi_latent": true
+    }
+  }
+}

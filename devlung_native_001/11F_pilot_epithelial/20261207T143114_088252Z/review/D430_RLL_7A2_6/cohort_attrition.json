@@ -1,0 +1,18 @@
+{
+  "sample": "D430_RLL_7A2_6",
+  "fit_cells": 10869,
+  "complete_tissue_core": 6939,
+  "n_historical_epithelial_core": 1665,
+  "primary_matched": 1665,
+  "anchor_id": "e5a70111353ce70c8549",
+  "candidate_types": {
+    "Epithelial mixed/unresolved": 928,
+    "Epithelial unresolved": 418,
+    "Neuroendocrine-like": 186,
+    "Ciliated-like": 48,
+    "Club/secretory-like": 36,
+    "Deuterosomal-like": 30,
+    "Distal progenitor-like": 17,
+    "AT2-like": 2
+  }
+}

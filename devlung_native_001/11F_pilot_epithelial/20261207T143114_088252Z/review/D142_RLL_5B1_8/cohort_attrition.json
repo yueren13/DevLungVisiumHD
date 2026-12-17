@@ -1,0 +1,19 @@
+{
+  "sample": "D142_RLL_5B1_8",
+  "fit_cells": 6036,
+  "complete_tissue_core": 4510,
+  "n_historical_epithelial_core": 1223,
+  "primary_matched": 1223,
+  "anchor_id": "e5a70111353ce70c8549",
+  "candidate_types": {
+    "Epithelial mixed/unresolved": 777,
+    "Basal-like": 138,
+    "AT2-like": 77,
+    "Airway progenitor-like": 65,
+    "Deuterosomal-like": 54,
+    "Epithelial unresolved": 46,
+    "Club/secretory-like": 29,
+    "Neuroendocrine-like": 29,
+    "Goblet-like": 8
+  }
+}

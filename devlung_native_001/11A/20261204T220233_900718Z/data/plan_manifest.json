@@ -1,0 +1,26 @@
+{
+  "anchor_run": "/host_root/nethome/reny28/Projects/ShortProject/LungDev_VisiumHD_example/tmp/lungdev_native_diffusion_v1/devlung_native_001/11R/20261204T215125_144192Z",
+  "anchor_id": "e5a70111353ce70c8549",
+  "plan_hash": "eb831d175be9389775aebc1d8dbac69a6ddd0ab7337ade4ac5c71f34670855f9",
+  "regions": {
+    "tiers": [
+      "pilot",
+      "intermediate",
+      "third",
+      "half"
+    ],
+    "core_um": {
+      "pilot": 1024,
+      "intermediate": 2048
+    },
+    "halo_um": 128,
+    "candidate_step_um": 128,
+    "min_tissue_fraction": 0.2,
+    "min_epi_cells": 50,
+    "manual_centers_array_rc": {},
+    "fit_fraction": {
+      "third": 0.3333333333333333,
+      "half": 0.5
+    }
+  }
+}
